@@ -5,7 +5,7 @@
     {
       "source": "^/odata/(.*)$",
       "target": "/odata/$1",
-      "destination": "RoleProto",
+      "destination": "Protocap-srv",
       "authenticationType": "xsuaa",
       "csrfProtection": false
     },
